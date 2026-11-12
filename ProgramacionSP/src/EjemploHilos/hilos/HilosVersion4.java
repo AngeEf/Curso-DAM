@@ -2,8 +2,8 @@ package EjemploHilos.hilos;
 
 import java.util.Scanner;
 
-public class HilosVersion4 implements Runnable 
-{	private static long espera[] = new long[3];
+public class HilosVersion4 implements Runnable {
+	private static long espera[] = new long[3];
 	public static Scanner sc = new Scanner(System.in);
 		
 	public static void setEspera()
@@ -13,13 +13,12 @@ public class HilosVersion4 implements Runnable
 		}
 	}
 	
-	public static void cerrar()
-	{	sc.close();
+	public static void cerrar() {	sc.close();
 	}
 
 	@Override
-	public void run()
-	{	System.out.println("Inicio de hilo: "+Thread.currentThread().getName());
+	public void run() {
+		System.out.println("Inicio de hilo: "+Thread.currentThread().getName());
 		String texto =Thread.currentThread().getName();
 		char ch = texto.charAt(6);
 		int i = Character.getNumericValue(ch);
@@ -32,8 +31,8 @@ public class HilosVersion4 implements Runnable
 		System.out.println("Fin de hilo: "+Thread.currentThread().getName());
 	}
 	
-    static void main(String[] args)
-	{	setEspera();
+    static void main(String[] args) {
+		setEspera();
 		HilosVersion4 a = new HilosVersion4();
 		Thread h1 = new Thread(a, "Hilos 1");
 		//                         0123456
