@@ -77,7 +77,7 @@ public class Principal {
         // Итоговые позиции ползунка: 0, 1, 2, 3 (ровно под 4 элемента массива)
         barra.setValues(0, 1, 0, 4);
         barra.setPreferredSize(new Dimension(300, 30));
-        // Привязываем слушатель изменения положения ползунка
+        // Привязываем слушатель изменения полоения ползунка
         barra.addAdjustmentListener(escBarra);
 
         jpInferior.add(barra);
